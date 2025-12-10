@@ -1,0 +1,94 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: right;
+    background: #0d1b2a;
+    color: #778da9;
+    border-bottom: 8px double #415a77;
+    border-radius: 8px;
+    text-shadow: -1px 1px 12px #778da9;
+    /* animation-name: hover-animation;
+    animation-duration: 1s;
+    animation-iteration-count: infinite; */
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.card:hover {
+    /* background-color: #778da9;
+    color: #0d1b2a;
+    border-bottom: 8px double #1b263b;
+    border-radius: 8px;
+    text-shadow: -1px 1px 12px #0d1b2a; */
+    animation: hover-animation 2s forwards;
+    animation-name: hover-animation;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+@keyframes hover-animation {
+    from {
+        background: #0d1b2a;
+        color: #778da9;
+        border-bottom: 8px double #415a77;
+        border-radius: 8px;
+        text-shadow: -1px 1px 12px #778da9;
+    }
+    30% {
+        background: #1b263b;
+        color: #415a77;
+        border-bottom: 8px double #1b263b;
+        border-radius: 8px;
+        text-shadow: -1px 1px 12px #415a77;
+    }
+    to {
+        background-color: #778da9;
+        color: #0d1b2a;
+        border-bottom: 8px double #1b263b;
+        border-radius: 8px;
+        text-shadow: -1px 1px 12px #0d1b2a;
+    }
+}
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
